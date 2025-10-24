@@ -63,7 +63,7 @@ function App() {
                   onClick={() => setShowGamesDropdown(!showGamesDropdown)}
                   className="bg-black text-red-600 px-5 py-2.5 rounded border-2 border-[crimson] font-bold hover:bg-[#1a1a1a] transition-colors min-w-[120px] flex items-center justify-center gap-2"
                 >
-                  Games <ChevronDown size={16} />
+                  Games (FS) <ChevronDown size={16} />
                 </button>
                 {showGamesDropdown && (
                   <div className="absolute right-0 mt-2 min-w-[200px] bg-[#1a1a1a] rounded border-2 border-[crimson] shadow-xl z-50">
