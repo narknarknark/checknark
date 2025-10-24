@@ -115,7 +115,7 @@ function App() {
           </h2>
 
           <p className="text-[crimson] text-lg leading-relaxed mb-12" style={{ fontFamily: 'Rajdhani, sans-serif' }}>
-            Hello! I am Nark, a fifteen-year-old kid from Illinois. I have made this site as a project for my classmates; but you may use this site for your liking. In the top right we have a "Games" dropdown, as well as a recommendation button which will take you to a Google Form. I will eventually read the recommendations and add these games!
+            Hello! I am Nark, a fifteen-year-old kid from Illinois. I have made this site as a project for my classmates; but you may use this site for your liking. In the top right we have a "Games" dropdown, as well as a recommendation button which will take you to a Google Form. I will eventually read the recommendations and add these games! (hello evan and skyler)
           </p>
 
           {/* Proxy Search Bar */}
