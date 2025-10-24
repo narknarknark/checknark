@@ -15,7 +15,7 @@ function App() {
     { name: 'OvO', path: '/games/ovo.html' },
     { name: 'BTD5', path: '/games/btd5.html' },
     { name: 'Minecraft 1.5.2', path: '/games/eagler.html' },
-    { name: 'skibidi', path: '/games/eagler.html'},
+    { name: 'Slither.IO', path: '/games/slither.html'},
   ];
 
   useEffect(() => {
