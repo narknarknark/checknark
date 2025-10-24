@@ -17,6 +17,7 @@ function App() {
     { name: 'Minecraft 1.5.2', path: '/games/eagler.html' },
     { name: 'Slither.IO', path: '/games/slither.html'},
     { name: 'Run 3', path: '/games/run3.html'},
+    { name: 'Fancy Pants Adventure 3', path: '/games/fpa3.html'},
   ];
 
   useEffect(() => {
