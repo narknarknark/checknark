@@ -16,6 +16,7 @@ function App() {
     { name: 'BTD5', path: '/games/btd5.html' },
     { name: 'Minecraft 1.5.2', path: '/games/eagler.html' },
     { name: 'Slither.IO', path: '/games/slither.html'},
+    { name: 'HS: Fleeing the Complex', path: '/games/hs.html'},
   ];
 
   useEffect(() => {
