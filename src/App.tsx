@@ -72,7 +72,6 @@ function App() {
                       <a
                         key={game.path}
                         href={game.path}
-                        target="_blank"
                         rel="noopener noreferrer"
                         className="block"
                       >
